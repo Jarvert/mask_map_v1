@@ -1,0 +1,38 @@
+@media screen and (max-width: 768px) {
+    .table-rwd thead {
+        display: none;
+    }
+
+    .table-rwd tbody tr {
+        display: block;
+        border: 1px solid #773a3a;
+        margin-top: 15px;
+        border-radius: 5px;
+        box-shadow: 1px 2px 4px 2px #773a3a;
+    }
+
+    .table-rwd tbody tr td {
+        display: block;
+        overflow: hidden;
+    }
+
+    .table-rwd tbody tr td::before {
+        content: attr(data-th)":";
+        color: rgb(184, 67, 67);
+        font-weight: 900;
+        font-size: 18px;
+        display: block;
+        float: left;
+        width: 25%;
+        text-align: right;
+        /*全部靠右*/
+        padding-right: 15px;
+        /*太右邊了，再調一點回來*/
+    }
+
+    .table-rwd tbody tr td span {
+        display: block;
+        float: left;
+        width: 75%;
+    }
+}

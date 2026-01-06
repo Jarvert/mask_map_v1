@@ -1,0 +1,129 @@
+        /*固定要用到的東西可以另外開一個css檔案來放，這樣寫程式上就會變得比較簡約
+        這個資料庫越大，之後寫程式會越輕鬆*/
+
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&display=swap');/*載入google font的字體*/
+
+        
+        /*設定顏色變數*/
+        :root{
+            --color01: #D5D2C1;
+            --color02: #BD8E62;
+            --color03: #A46843;
+            --color04: #370d00;
+
+            /*背景色*/
+            /*文字顏色*/
+        }
+        body{
+            font-family: "Noto Sans TC", sans-serif;
+        }
+
+/* 字體粗細 */
+.fw-100{
+    font-weight: 100;
+}
+.fw-200{
+    font-weight: 200;
+}
+.fw-300{
+    font-weight: 300;
+}
+.fw-400{
+    font-weight: 400;
+}
+.fw-500{
+    font-weight: 500;
+}
+.fw-600{
+    font-weight: 600;
+}
+.fw-700{
+    font-weight: 700;
+}
+.fw-800{
+    font-weight: 800;
+}
+.fw-900{
+    font-weight: 900;
+}
+
+/*背景圖相關*/
+.bg-cover{
+    background-position: center center;
+    background-size: cover;
+}
+
+/*roller相關*/
+.roller-box-t{
+    position: relative;
+    overflow: hidden;
+}
+.roller-box-t .roller{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.2);
+    transform: translateY(-100%);
+    transition: transform 1.5s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.roller-box-t:hover .roller{
+    transform: translateX(0);
+}
+
+.roller-box-b{
+    position: relative;
+    overflow: hidden;
+}
+.roller-box-b .roller{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.2);
+    transform: translateY(100%);
+    transition: transform 1.5s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.roller-box-b:hover .roller{
+    transform: translateX(0);
+}
+
+.roller-box-l{
+    position: relative;
+    overflow: hidden;
+}
+.roller-box-l .roller{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.2);
+    transform: translateX(-100%);
+    transition: transform 1.5s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.roller-box-l:hover .roller{
+    transform: translateY(0);
+}
+
+.roller-box-r{
+    position: relative;
+    overflow: hidden;
+}
+.roller-box-r .roller{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.2);
+    transform: translateX(100%);
+    transition: transform 1.5s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.roller-box-r:hover .roller{
+    transform: translateY(0);
+}
+
+
